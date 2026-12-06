@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://0v8t8f7xyho1"]
+
+[ext_resource type="Script" uid="uid://bhd6xhl3mklux" path="res://addons/godot_super-wakatime/scripts'/knight.gd" id="1_ta27c"]
+[ext_resource type="Texture2D" uid="uid://b51hapmij2af1" path="res://addons/godot_super-wakatime/assets/knight-idle-trimmed.png" id="2_b2ko8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c6na2"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(0, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe5l1"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(256, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ock2r"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(512, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oxvji"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(768, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x3q6r"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(1024, 0, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77jah"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(0, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7l3f"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(256, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ojfa6"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(512, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6kq1r"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(768, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8t3xm"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(1024, 256, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kkyo5"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(0, 512, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7m3so"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(256, 512, 256, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nk63m"]
+atlas = ExtResource("2_b2ko8")
+region = Rect2(512, 512, 256, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1vivr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c6na2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe5l1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ock2r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oxvji")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x3q6r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77jah")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7l3f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ojfa6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6kq1r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8t3xm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kkyo5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7m3so")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nk63m")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vivr"]
+size = Vector2(10, 26.261642)
+
+[node name="Node2D" type="Node2D" unique_id=784327426]
+
+[node name="knight" type="CharacterBody2D" parent="." unique_id=1307228620]
+script = ExtResource("1_ta27c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="knight" unique_id=1213049664]
+position = Vector2(-3.9999986, -16)
+scale = Vector2(0.14508931, 0.13551682)
+sprite_frames = SubResource("SpriteFrames_1vivr")
+frame_progress = 0.7725831
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="knight" unique_id=1036989879]
+position = Vector2(-4.000004, -12.500001)
+scale = Vector2(0.7692307, 0.79964536)
+shape = SubResource("RectangleShape2D_1vivr")
